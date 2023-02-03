@@ -8,6 +8,8 @@
 O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":7
 ```
 ## 1.3 Deseja Realizar Orçamento Estimado
+**Deve-se validar se o munícipio está coberto pelos serviços da CPFL**
+
 
 ![image](https://user-images.githubusercontent.com/124386955/216668110-b16b0999-905a-4ed7-ab4e-b67822181f7f.png)
 
@@ -17,7 +19,7 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 /api/webservices/validar/empresa?codigoMunicipio=3528403&cnpjCliente=21666653000184
 ```
 
-###### Deve-se validar se o munícipio está coberto pelos serviços da CPFL
+
  _________________________________________________________________________
 
 
