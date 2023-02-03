@@ -1,0 +1,277 @@
+
+# 🛡️ 1.0 Criação do Projeto 
+
+
+
+## 1.2 Escolher Serviço 
+```
+O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":7
+```
+## 1.3 Deseja Realizar Orçamento Estimado
+**Deve-se validar se o munícipio está coberto pelos serviços da CPFL**
+
+
+![image](https://user-images.githubusercontent.com/124386955/216668110-b16b0999-905a-4ed7-ab4e-b67822181f7f.png)
+
+
+
+```
+/api/webservices/validar/empresa?codigoMunicipio=3528403&cnpjCliente=21666653000184
+```
+
+
+ 
+
+
+## 2.0 Criação do Contrato
+
+**Front irá coletar as informações referentes ao projeto** 
+
+
+## 2.1 Confirmar Dados Para Contrato
+
+### Clique para Expandir Lista JSON
+<details><summary>Expandir</summary>
+<p>
+
+
+```
+{
+    "cd_Classificacao": 7,
+    "ds_Titulo": "TESTE FLUXO 7",
+    "email_Profissional_Responsavel": "teste@teste.com",
+    "enderecoInstalacao": {
+        "cd_Segmento": 5,
+        "cd_Logradouro": 2020831,
+        "cd_Bairro": 145521,
+        "cd_Municipio": 3520509,
+        "nr_Cep": "13348380",
+        "nm_Logradouro": "R ANTONIO CANTELLI",
+        "nm_Bairro": "JD MORADA DO SOL",
+        "nr_Imovel": "616",
+        "cd_Tipo_complemento": "BL",
+        "cd_Tipo_complemento_2": "AP",
+        "ds_Complemento": "A",
+        "ds_Complemento_2": "210",
+        "ds_Referencia": "Em frente ao posto de gasolina",
+        "ds_Localizacao": "URBANA"
+    },
+    "enderecoCliente": {
+    "cd_Segmento": 5,
+    "cd_Logradouro": 2020831,
+    "cd_Bairro": 145521,
+    "cd_Municipio": 3520509,
+    "nr_Cep": "13348380",
+    "nm_Logradouro": "R ANTONIO CANTELLI",
+    "nm_Bairro": "JD MORADA DO SOL",
+    "nr_Imovel": "616",
+    "cd_Tipo_complemento": "BL",
+    "cd_Tipo_complemento_2": "AP",
+    "ds_Complemento": "A",
+    "ds_Complemento_2": "210",
+    "ds_Referencia": "Em frente ao posto de gasolina",
+    "ds_Localizacao": "URBANA"
+    },
+    "testemunhas": [
+    {
+        "nome": "LARISSA",
+        "sobrenome": "JIMENA PERINI",
+        "documento": "46742848642",
+        "dtNascimento": "01/01/1990",
+        "email": "perine.jimena@gmail.com",
+        "telefone": "(19)38476534",
+        "celular": "(19)982346543"
+    },
+    {
+        "nome": "MARINA",
+        "sobrenome": "FRANCISCO SANTOS",
+        "documento": "05842638304",
+        "dtNascimento": "01/01/1990",
+        "email": "perine.jimena@gmail.com",
+        "telefone": "(19)38476534",
+        "celular": "(19)982346543",
+        "cpf": "31125532505"
+    }
+    ],
+    "projetoInformacoesAdicionais": {
+        "Id_Finalidade_Solic": 19
+    },
+    "cliente": {
+        "tipoPessoa": 1,
+        "razaoSocial": "ILIARIOS S",
+        "nomeFantasia": "Teste",
+        "dataInicioAtividadeEconomica": "11/06/2007",
+        "cnpj": "08891158000100",
+        "telefone": "string",
+        "celular": "(19)99140-0808",
+        "email": "karina.barrufi@pdg.com.br",
+        "codigoNaturezaJuridica": "213-5",
+        "IdFinalidadeUso": 280
+    },
+    "projetoCompartilhamentoPoste": {
+        "caracteristicaEmpresa": 1,
+        "tipoEmpresa": 1,
+        "tipoNegociacao": 1,
+        "numeroAtoOutorga": "1234234235",
+        "dataAtoOutorga": "2023-02-02T14:39:13.437Z",
+        "quantidadePostes": 2,
+        "gestorTecnico": {
+            "nome": "Lucas Emanuel",
+            "cargo": "Analista",
+            "email": "lucas.emanuel@teste.com",
+            "telefone": "48991959594",
+            "enderecoGestorTecnico": {
+                "cd_Endereco": 281580,
+                "cd_Pessoa": 44896,
+                "cd_Segmento": 5,
+                "cd_Logradouro": 137952,
+                "cd_Bairro": 11843,
+                "cd_Distrito": 0,
+                "cd_Municipio": 3509502,
+                "nr_Cep": "13041350",
+                "nm_Logradouro": "R LOGRADOURO PROVISORIO",
+                "nm_Bairro": "Provisório",
+                "nm_Distrito": "Provisório",
+                "nr_Imovel": "539",
+                "cd_Tipo_complemento": "casa",
+                "ds_Complemento": "casa",
+                "ds_Referencia": "escola viva vida",
+                "cd_Aer": "CAM001",
+                "ds_Localizacao": "teste"
+            }
+        },
+        "gestorComercial": {
+            "nome": "André",
+            "cargo": "Renan",
+            "email": "andre.renan@teste.com",
+            "telefone": "48997949596",
+            "enderecoGestorComercial": {
+                "cd_Endereco": 281580,
+                "cd_Pessoa": 44896,
+                "cd_Segmento": 5,
+                "cd_Logradouro": 137952,
+                "cd_Bairro": 11843,
+                "cd_Distrito": 0,
+                "cd_Municipio": 3509502,
+                "nr_Cep": "13041350",
+                "nm_Logradouro": "R LOGRADOURO PROVISORIO",
+                "nm_Bairro": "Provisório",
+                "nm_Distrito": "Provisório",
+                "nr_Imovel": "539",
+                "cd_Tipo_complemento": "casa",
+                "ds_Complemento": "casa",
+                "ds_Referencia": "escola viva vida",
+                "cd_Aer": "CAM001",
+                "ds_Localizacao": "teste"
+            }
+        },
+        "solicitantes": [
+            {
+                "nomeSolicitante": "Marcos Aurélio",
+                "telefoneSolicitante": "51995949697"
+            }
+        ],
+        "CodigoMunicipios": [
+            1100015,
+            1100023
+          ],
+          "Rota": [
+            {
+              "Endereco": {
+                "Cd_Logradouro": 111,
+                "Cd_Municipio": 333,
+                "Cd_Bairro": 222,
+                "nm_logradouro": "log 111",
+                "nm_municipio": "muni 333",
+                "nm_bairro": "bairro 222"
+              },
+              "NumeroFinal": "ni",
+              "NumeroInicial": "nf"
+            },
+            {
+              "Endereco": {
+                "Cd_Logradouro": 111,
+                "Cd_Municipio": 333,
+                "Cd_Bairro": 222,
+                "nm_logradouro": "log 111",
+                "nm_municipio": "muni 333",
+                "nm_bairro": "bairro 222"
+              },
+              "NumeroFinal": "ni",
+              "NumeroInicial": "nf"
+            }
+          ],
+        "informacoesAdicionaisParaDistrato": {
+            "ramoAtividadeCliente": "Comercial",
+            "pontosDesocupados": 2,
+            "nrAtividadeOuNotaServicoDesocupacao": 1
+        },
+        "plaquetaCliente": "Informativo",
+        "grupoEconomico": "Informativo",
+        "totalPostes": 20,
+        "totalPontosProjeto": 8,
+        "pontosNovos": 5,
+        "pontosDesocupar": 2,
+        "pontosOcupados": 7,
+        "pontosRegularizar": 1,
+        "totalPontosFaturados": 10
+    },
+    "representanteLegal": {
+        "nome": "Sarah",
+        "sobrenoNome": "Rodrigues",
+        "cargo": "Proprietária",
+        "email": "sarah.rodrigues@teste.com",
+        "cpf": "51298432073",
+        "rg": "286432961"
+    }
+}
+```
+
+</p>
+</details>
+
+**Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
+
+![image](https://user-images.githubusercontent.com/124386955/216677526-e2df629a-3d13-411a-8f43-81e39447c5b8.png)
+
+
+**ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
+
+
+![image](https://user-images.githubusercontent.com/124386955/216677810-ca68159e-9cee-49fe-9bde-17ef30c59ca5.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+______________________________________________________________________________
+
+
+# 📝 Changelog
+
+### 💡 Feature
+#### `1.0.1 - 24/11/2022`
+- Update de versão das lib - into orçamento fluxo 13
+
+### 🐛 Bugs
+####
+- 
+
+### ❓ Questions
+####
+- 
+
+## 🚀 Funcionalidades previstas
+- Endpoint
+- 
+#### ESPECIFICAÇÃO FUNCIONAL :  https://link.do.arquivo.com
