@@ -41,8 +41,12 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 ![image](https://user-images.githubusercontent.com/124386955/216677810-ca68159e-9cee-49fe-9bde-17ef30c59ca5.png)
 
 
-```
-{
+<details><summary>Clique para Expandir Lista JSON</summary>
+<p>
+
+
+```python
+print("{
     "cd_Classificacao": 7,
     "ds_Titulo": "TESTE FLUXO 7",
     "email_Profissional_Responsavel": "teste@teste.com",
@@ -230,29 +234,24 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
         "cpf": "51298432073",
         "rg": "286432961"
     }
-}
+}")
 ```
 
+</p>
+</details>
 
 
 
 
-## Fluxo de Detalhamento dos EndPoints
-##### Request URL (verbo POST) -> ​/api​/criarprojeto)
-
-<details>
-  <summary>Endereço do Cliente:</summary>
-
-```json
- "enderecoCliente": {  }
-```
-## Fluxo de Detalhamento dos EndPoints
-```json
-{}
-
-```
 
 
+
+
+
+
+
+
+______________________________________________________________________________
 
 
 # 📝 Changelog
