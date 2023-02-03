@@ -41,7 +41,197 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 ![image](https://user-images.githubusercontent.com/124386955/216677810-ca68159e-9cee-49fe-9bde-17ef30c59ca5.png)
 
 
-
+```
+{
+    "cd_Classificacao": 7,
+    "ds_Titulo": "TESTE FLUXO 7",
+    "email_Profissional_Responsavel": "teste@teste.com",
+    "enderecoInstalacao": {
+        "cd_Segmento": 5,
+        "cd_Logradouro": 2020831,
+        "cd_Bairro": 145521,
+        "cd_Municipio": 3520509,
+        "nr_Cep": "13348380",
+        "nm_Logradouro": "R ANTONIO CANTELLI",
+        "nm_Bairro": "JD MORADA DO SOL",
+        "nr_Imovel": "616",
+        "cd_Tipo_complemento": "BL",
+        "cd_Tipo_complemento_2": "AP",
+        "ds_Complemento": "A",
+        "ds_Complemento_2": "210",
+        "ds_Referencia": "Em frente ao posto de gasolina",
+        "ds_Localizacao": "URBANA"
+    },
+    "enderecoCliente": {
+    "cd_Segmento": 5,
+    "cd_Logradouro": 2020831,
+    "cd_Bairro": 145521,
+    "cd_Municipio": 3520509,
+    "nr_Cep": "13348380",
+    "nm_Logradouro": "R ANTONIO CANTELLI",
+    "nm_Bairro": "JD MORADA DO SOL",
+    "nr_Imovel": "616",
+    "cd_Tipo_complemento": "BL",
+    "cd_Tipo_complemento_2": "AP",
+    "ds_Complemento": "A",
+    "ds_Complemento_2": "210",
+    "ds_Referencia": "Em frente ao posto de gasolina",
+    "ds_Localizacao": "URBANA"
+    },
+    "testemunhas": [
+    {
+        "nome": "LARISSA",
+        "sobrenome": "JIMENA PERINI",
+        "documento": "46742848642",
+        "dtNascimento": "01/01/1990",
+        "email": "perine.jimena@gmail.com",
+        "telefone": "(19)38476534",
+        "celular": "(19)982346543"
+    },
+    {
+        "nome": "MARINA",
+        "sobrenome": "FRANCISCO SANTOS",
+        "documento": "05842638304",
+        "dtNascimento": "01/01/1990",
+        "email": "perine.jimena@gmail.com",
+        "telefone": "(19)38476534",
+        "celular": "(19)982346543",
+        "cpf": "31125532505"
+    }
+    ],
+    "projetoInformacoesAdicionais": {
+        "Id_Finalidade_Solic": 19
+    },
+    "cliente": {
+        "tipoPessoa": 1,
+        "razaoSocial": "ILIARIOS S",
+        "nomeFantasia": "Teste",
+        "dataInicioAtividadeEconomica": "11/06/2007",
+        "cnpj": "08891158000100",
+        "telefone": "string",
+        "celular": "(19)99140-0808",
+        "email": "karina.barrufi@pdg.com.br",
+        "codigoNaturezaJuridica": "213-5",
+        "IdFinalidadeUso": 280
+    },
+    "projetoCompartilhamentoPoste": {
+        "caracteristicaEmpresa": 1,
+        "tipoEmpresa": 1,
+        "tipoNegociacao": 1,
+        "numeroAtoOutorga": "1234234235",
+        "dataAtoOutorga": "2023-02-02T14:39:13.437Z",
+        "quantidadePostes": 2,
+        "gestorTecnico": {
+            "nome": "Lucas Emanuel",
+            "cargo": "Analista",
+            "email": "lucas.emanuel@teste.com",
+            "telefone": "48991959594",
+            "enderecoGestorTecnico": {
+                "cd_Endereco": 281580,
+                "cd_Pessoa": 44896,
+                "cd_Segmento": 5,
+                "cd_Logradouro": 137952,
+                "cd_Bairro": 11843,
+                "cd_Distrito": 0,
+                "cd_Municipio": 3509502,
+                "nr_Cep": "13041350",
+                "nm_Logradouro": "R LOGRADOURO PROVISORIO",
+                "nm_Bairro": "Provisório",
+                "nm_Distrito": "Provisório",
+                "nr_Imovel": "539",
+                "cd_Tipo_complemento": "casa",
+                "ds_Complemento": "casa",
+                "ds_Referencia": "escola viva vida",
+                "cd_Aer": "CAM001",
+                "ds_Localizacao": "teste"
+            }
+        },
+        "gestorComercial": {
+            "nome": "André",
+            "cargo": "Renan",
+            "email": "andre.renan@teste.com",
+            "telefone": "48997949596",
+            "enderecoGestorComercial": {
+                "cd_Endereco": 281580,
+                "cd_Pessoa": 44896,
+                "cd_Segmento": 5,
+                "cd_Logradouro": 137952,
+                "cd_Bairro": 11843,
+                "cd_Distrito": 0,
+                "cd_Municipio": 3509502,
+                "nr_Cep": "13041350",
+                "nm_Logradouro": "R LOGRADOURO PROVISORIO",
+                "nm_Bairro": "Provisório",
+                "nm_Distrito": "Provisório",
+                "nr_Imovel": "539",
+                "cd_Tipo_complemento": "casa",
+                "ds_Complemento": "casa",
+                "ds_Referencia": "escola viva vida",
+                "cd_Aer": "CAM001",
+                "ds_Localizacao": "teste"
+            }
+        },
+        "solicitantes": [
+            {
+                "nomeSolicitante": "Marcos Aurélio",
+                "telefoneSolicitante": "51995949697"
+            }
+        ],
+        "CodigoMunicipios": [
+            1100015,
+            1100023
+          ],
+          "Rota": [
+            {
+              "Endereco": {
+                "Cd_Logradouro": 111,
+                "Cd_Municipio": 333,
+                "Cd_Bairro": 222,
+                "nm_logradouro": "log 111",
+                "nm_municipio": "muni 333",
+                "nm_bairro": "bairro 222"
+              },
+              "NumeroFinal": "ni",
+              "NumeroInicial": "nf"
+            },
+            {
+              "Endereco": {
+                "Cd_Logradouro": 111,
+                "Cd_Municipio": 333,
+                "Cd_Bairro": 222,
+                "nm_logradouro": "log 111",
+                "nm_municipio": "muni 333",
+                "nm_bairro": "bairro 222"
+              },
+              "NumeroFinal": "ni",
+              "NumeroInicial": "nf"
+            }
+          ],
+        "informacoesAdicionaisParaDistrato": {
+            "ramoAtividadeCliente": "Comercial",
+            "pontosDesocupados": 2,
+            "nrAtividadeOuNotaServicoDesocupacao": 1
+        },
+        "plaquetaCliente": "Informativo",
+        "grupoEconomico": "Informativo",
+        "totalPostes": 20,
+        "totalPontosProjeto": 8,
+        "pontosNovos": 5,
+        "pontosDesocupar": 2,
+        "pontosOcupados": 7,
+        "pontosRegularizar": 1,
+        "totalPontosFaturados": 10
+    },
+    "representanteLegal": {
+        "nome": "Sarah",
+        "sobrenoNome": "Rodrigues",
+        "cargo": "Proprietária",
+        "email": "sarah.rodrigues@teste.com",
+        "cpf": "51298432073",
+        "rg": "286432961"
+    }
+}
+```
 
 
 
