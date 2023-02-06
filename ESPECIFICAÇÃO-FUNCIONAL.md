@@ -1,7 +1,5 @@
-|               |               |
-| ------------- | ------------- |
-|![image](https://user-images.githubusercontent.com/124386955/216997832-84d545c5-f774-4629-a6fc-275b4deb307a.png) | ![image](https://user-images.githubusercontent.com/124386955/216997873-1b8d7140-cff6-42af-a95c-2ac5dec9f7f9.png) |
 
+![cópia-banner-com logos](https://user-images.githubusercontent.com/124386955/217050140-21f92826-3ebc-4b1c-8bd0-d3272a57c511.png)
 
 
 
