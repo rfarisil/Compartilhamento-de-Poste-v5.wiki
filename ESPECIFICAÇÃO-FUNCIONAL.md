@@ -1,6 +1,3 @@
-## ESPECIFICAÇÃO FUNCIONAL
-
-
 #### **DADOS DO REQUERIMENTO**
 
 Requerimento
