@@ -261,7 +261,7 @@ O filtro será pelo estado/município.	Combobox apresentando lista de município
 18	Para Ocupantes Existentes – Qual a quantidade de postes que utiliza atualmente na rede da CPFL?	Mesma regra do 1.	Sim caso Ocupantes Existentes		(Limite de 300 postes).
 
 
-### Box Dados do Gestor Técnico
+**Box Dados do Gestor Técnico**
 
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco	Observação
 1	Nome do Gestor Técnico (Gestor Técnico é o responsável pela parte técnica e projetos)	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 
@@ -276,7 +276,7 @@ Em caso de Novo Contrato, permitir preenchimento manual.	SIM
 9	Cidade (Gestor Técnico)	Mesma regra do 1.	SIM		
 10	Estado (Gestor Técnico)	Mesma regra do 1.	SIM		
 
-#### Box Dados do Gestor Comercial
+**Box Dados do Gestor Comercial**
 	
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco
 1	Nome do Gestor Comercial (Gestor Comercial  éComercial é o responsável pelo contrato e pagamento da fatura)	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 
@@ -291,7 +291,7 @@ Em caso de Novo Contrato, permitir preenchimento manual.	SIM
 9	Cidade (Gestor Comercial)	Mesma regra do 1.	SIM	
 10	Estado (Gestor Comercial)	Mesma regra do 1.	SIM	
 
-#### Box Dados do Representante Legal
+**Box Dados do Representante Legal**
 
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco
 1	Nome do Representante Legal	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 
@@ -303,7 +303,7 @@ Em caso de Novo Contrato, permitir preenchimento manual.	SIM
 	Mesma regra do 1.	SIM	
 
 
-#### Box Dados da Testemunha
+**Box Dados da Testemunha**
 
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco
 1	Nome da Testemunha	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 
@@ -353,7 +353,7 @@ A Distribuidora tem o prazo de 30 (trinta) dias para informar ao Ocupante e ao p
 
 Permanecemos à disposição para outros esclarecimentos necessários.
 
-### Atenciosamente,
+Atenciosamente,
 [EMPRESA].
 Fonte	Calibri; 12px; RGB 0-0-0
 Também é após os anexos que será obtido o protocolo SAP/ git número de atividade.   
@@ -363,7 +363,7 @@ Seguiremos para a etapa 4.0 Análise de Documentos.
 Poderá executar esta etapa: Cliente (Operadora) ou Representante Legal ou Responsável Técnico..
 Esta etapa ocorrerá somente caso seja um Contrato Existente (após selecionada a opção NEGOCIAÇÃO DE CONTRATO).
 
-### Box Dados do Cliente	
+**Box Dados do Cliente**	
 
 Para Tipo de Negociação igual a Renovação ou Aditivo, solicitar o preenchimento dos formulários a seguir:
 
@@ -378,7 +378,7 @@ Nº	Nome / Descrição do Campo	Tipo de Preenchimento	Obrigatoriedade	Tabela / C
 
 OBS: As informações (4 e 5) da tabela serão armazenadas no SAP CCS. As informações de 1 a 3 serão provenientes do SAP CCS.
 
-#### Box Dados do Pedido
+**Box Dados do Pedido**
 
 Nº	Nome / Descrição do Campo	Observações	Tabela / Coluna no Banco	Observações
 1	Detalhar a solicitação:			
@@ -403,7 +403,7 @@ Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna n
 13	Telefone/Celular do(s) Solicitante(s)	Mesma regra do 1.	SIM		
 14	Ramo de Atividade do Ocupante	Mesma regra do 1.	SIM		
 
-#### Box Dados do Representante Legal
+**Box Dados do Representante Legal**
 
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco
 1	Nome do Representante Legal	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 	SIM	
@@ -414,7 +414,7 @@ Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna n
 	Mesma regra do 1.	SIM	
 
 
-#### Box Dados da Testemunha
+**Box Dados da Testemunha**
 
 Nº	Nome/Descrição do Campo	Tipo de Preenchimento	Obrigatório	Tabela/Coluna no Banco
 1	Nome da Testemunha	Essa informação poderá ser automaticamente preenchida a partir dos dados do CNPJ cadastradas previamente no sistema e não pode ser alterada. 
@@ -424,7 +424,7 @@ Em caso de Novo Contrato, permitir preenchimento manual.	SIM
 4	RG (Testemunha)
 	Mesma regra do 1.	SIM	
 
-### Box Dados do Pedido
+**Box Dados do Pedido**
 
 Nº	Nome / Descrição do Campo	Observações	Tabela / Coluna no Banco	Observações
 1	Quantos pontos serão desocupados?			
@@ -461,7 +461,7 @@ A Distribuidora tem o prazo de 30 (trinta) dias para informar ao Ocupante e ao p
 
 Permanecemos à disposição para outros esclarecimentos necessários.
 
-### Atenciosamente,
+Atenciosamente,
 [EMPRESA].
 Fonte	Calibri; 12px; RGB 0-0-0
 Também é após os anexos que será obtido o protocolo SAP/ número de atividade.   
@@ -472,7 +472,7 @@ Seguiremos para a etapa 4.0 Análise de Documentos.
 Poderá executar esta etapa: Responsável Técnico.  
 Esta etapa ocorrerá somente caso seja um Contrato Existente (após selecionada a opção Apresentação de Projeto Para Ocupação de Poste) ou após aprovação da análise (2) para um Contrato Novo.
 
-### Box Dados do Cliente	
+**Box Dados do Cliente**	
 
 	Neste momento, o preenchimento dos dados pessoais do cliente deverá buscar automaticamente os dados de Nº1 a Nº3 da tabela abaixo, devendo preencher manualmente a linha de Nº4 e Nº5.
 
@@ -485,7 +485,7 @@ Nº	Nome / Descrição do Campo	Tipo de Preenchimento	Obrigatoriedade	Tabela / C
 
 OBS: As informações (4 e 5) da tabela serão armazenadas no SAP CCS. As informações de 1 a 3 serão provenientes do SAP CCS.
 
-### Box Dados do Projeto
+**Box Dados do Projeto**
 
 •	O item 2 deve sempre ser maior que zero, caso não seja, mostrar o informativo abaixo: 
 Informativo	Necessário informar a Quantidade de Postes relacionadas ao projeto.
@@ -505,7 +505,7 @@ Nº	Nome / Descrição do Campo	Observações	Tabela / Coluna no Banco	Observaç
 7	Pontos a regularizar			
 8	Total Quantidade de Pontos Faturados	Automático		(somatório dos itens 4, e 7, menos o item 5)
 
-#### Total Quantidade de Pontos = Item4 + Item7 – Item5
+**Total Quantidade de Pontos = Item4 + Item7 – Item5**
 
 OBS: 
 Exemplos Total Quantidade de Pontos:
@@ -533,7 +533,7 @@ As informações da tabela serão armazenadas no SAP CCS.
 
 
 
-#### Box Rota do Projeto
+**Box Rota do Projeto**
 
 Deverá haver um informativo explicando o preenchimento deste box conforme detalhado abaixo:
 
@@ -604,7 +604,7 @@ Fonte	Calibri; 12px; RGB 0-0-0
 
 
 
-### **Informativo Conforme Resolução Conjunta ANEEL/ANATEL 001/1999 a Distribuidora tem o prazo total de até 90 (noventa) dias, contado da data de seu recebimento da solicitação, para informar ao Ocupante e ao profissional responsável o resultado da análise da atividade.**
+**Informativo Conforme Resolução Conjunta ANEEL/ANATEL 001/1999 a Distribuidora tem o prazo total de até 90 (noventa) dias, contado da data de seu recebimento da solicitação, para informar ao Ocupante e ao profissional responsável o resultado da análise da atividade.**
 
 No resultado da análise da solicitação serão apresentadas eventuais ressalvas e, quando for o caso, os respectivos motivos de reprovação e as providências corretivas necessárias.
 Também é após os anexos que será obtido o protocolo SAP/ número de atividade. 
@@ -748,7 +748,7 @@ Poderá executar esta etapa: Cliente (Operadora) ou Representante Legal.
 Caso chegue nesta etapa, haverá um botão Revisar Pedido será permitido alterar os dados de formulário(s) previamente preenchido(s) e passar pela etapa 2.2 ou 2.5 Anexar Arquivos novamentenovamente acrescentando novos arquivos sem remover os já existentes. 
 Após a conclusão da etapa de Anexos, a revisão estará concluída e voltaremos para a etapa 4.0 Análise de Documentos, abrindo uma nova Análise Comercial (1) com loop.
 
-5.0 Verificação de Contrato
+### 5.0 Verificação de Contrato
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Ao chegar nesta etapa criaremos a Análise Comercial (2) com loop. 
@@ -826,7 +826,7 @@ Atenciosamente,
 
 FONTE	Calibri; 12px; RGB 0-0-0;
 
-6.0 Análise Comercial
+### 6.0 Análise Comercial
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Nesta etapa, será aberta uma Análise Comercial (3) com loop conforme detalhado abaixo:
@@ -1317,7 +1317,7 @@ FONTE	Calibri; 12px; RGB 0-0-0;
 
 
 
-### **Especificações	Redação do e-mail da análise (11) Segundo Reorçamento / Cancelado**
+**Especificações	Redação do e-mail da análise (11) Segundo Reorçamento / Cancelado**
 **Título do E-mail	Atividade [Número da Atividade] |  Orçamento vencido**
 **Corpo do E-mail	Prezado(a),**
 
