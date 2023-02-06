@@ -7,7 +7,7 @@
 
 
 
-#### **DADOS DO REQUERIMENTO**
+**DADOS DO REQUERIMENTO**
 
 Requerimento
 07 – Compartilhamento de Postes
@@ -15,19 +15,19 @@ Requerimento
 Solicitante(s)
 Fórum Reunião Funcional – CPFL 
 
-### Aplicações Envolvidas
+**Aplicações Envolvidas**
 
   PP – Projetos Particulares;
   CCS - SAP;
 	
-### **CONTROLE DE VERSÃO**
+**CONTROLE DE VERSÃO**
  
   Versão	Responsável	Descrição	Data
 54	Rafael Piedade Oliveira	Elaboração do documento	283/09/2022
 0	Gustavo Souza da Rosa	Elaboração do documento	29/08/2022
 
 
-### PROFISSIONAIS ENVOLVIDOS
+ **PROFISSIONAIS ENVOLVIDOS**
 
 Nome	Contato
 Rafael Piedade Oliveira	rafael.piedadeoliveira@nttdata.com
@@ -38,7 +38,7 @@ Gustavo Souza da Rosa	gustavo.souzarosa@everis.nttdata.com
 
 
 
-#### LEGENDAS DE PENDÊNCIAS NO DOCUMENTO
+**LEGENDAS DE PENDÊNCIAS NO DOCUMENTO**
 	
 	É possível realizar um CONTROL F (busca) pelos Prefixos abaixo e encontrar as pendências no documento.
 	
@@ -47,22 +47,6 @@ Prefixo no Documento	Cor	Entendimento
 [NECESSITA ALINHAMENTO ADR/AGV]:	Verde	Necessário alinhamento AGV.
 [A DEFINIR]:	Azul	Necessário posicionamento da área de negócio ou detalhamento pendente.
 [FORA DE ESCOPO]:	Azul-petróleo	Não contemplado no escopo do projeto e deverá ser tratado como change.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
