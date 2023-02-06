@@ -1351,7 +1351,7 @@ Atenciosamente,
 FONTE	Calibri; 12px; RGB 0-0-0;
 
 	Seguiremos para próxima etapa. 
-10.6 Execução de Obra pela Distribuidora
+### 10.6 Execução de Obra pela Distribuidora
 
 	[NECESSITA DEV SAP]: Fazer a interface XI_RETORNO_R3 estar preparada para receber as medidas X104 ou X105 que indicam paralização de obra. Caso recebermos a abertura de uma dessas medidas (pode ser que aconteça ou não), criaremos uma Análise Iniciado Suspensão De Obra (esse grupo não existe no legado, necessita ser criado) e mudaremos o STATUS do projeto conforme detalhado abaixo:
 
@@ -1452,7 +1452,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 1	Interno		Aguardando Validação de Empresa Contratada	Aguardando	Após fechamento das medidas X154 e X155.
 2	Externo		Documentos do Executor em Análise	Em análise	Igual ao interno.
 
-10.8 Cliente irá Enviar os Documentos da Empresa Contratada  
+### 10.8 Cliente irá Enviar os Documentos da Empresa Contratada  
 	
 	Esta etapa a partir da 10.8 é o que conhecemos hoje no PP antigo como atividade 47.
 	Quando o Responsável Técnico da obra de modificação da rede para atender o compartilhamento solicitar sua entrada nesta atividade, habilitará o botão Enviar Documentos (botão habilitado apenas para o externo) em tela apenas para este projetista em questão. Este botão habilitará uma nova etapa de anexo de documentos, e criará uma Análise Técnica (13) com loop e mudaremos o STATUS do projeto conforme indicado abaixo:
@@ -1620,7 +1620,7 @@ FONTE	Calibri; 12px; RGB 0-0-0;
 
 	Neste momento deveria ser disparada a medida 0510 no ECC, porém, como não temos comunicação seguirá de forma manual pelo usuário (conforme já ocorre hoje). 
 	Seguiremos para a etapa 11.0 Autorização Para Ocupação, em paralelo com a etapa 10.9.1 Incorporação de Ativos. 
-10.9.1 Incorporação de Ativos e Restituição
+### 10.9.1 Incorporação de Ativos e Restituição
 
 	Após a conclusão do Comissionamento da Obra em campo e em paralelo com a Autorização para Ocupação, será criada análise técnica (16). 
 Mudaremos o status do site para:
