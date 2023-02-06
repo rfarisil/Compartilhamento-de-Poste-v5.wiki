@@ -52,10 +52,14 @@ Prefixo no Documento	Cor	Entendimento
 
 ### ÍNDICE
 
-```
-LEGENDAS DE PENDÊNCIAS NO DOCUMENTO-2
-PONTOS DE ATENÇÃO-4
+``
+LEGENDAS DE PENDÊNCIAS NO DOCUMENTO-2 - 
+PONTOS DE ATENÇÃO-4 - 
 DETALHAMENTO-5
+``
+
+```
+
 1.0 Criação do Projeto-5
 1.1 Login-5
 1.2 Escolher Serviço-5
