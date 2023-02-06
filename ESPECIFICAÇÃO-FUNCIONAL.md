@@ -68,51 +68,51 @@ Prefixo no Documento	Cor	Entendimento
 
 ### ÍNDICE
 
-
-LEGENDAS DE PENDÊNCIAS NO DOCUMENTO	2
-PONTOS DE ATENÇÃO	4
-DETALHAMENTO	5
-1.0 Criação do Projeto	5
-1.1 Login	5
-1.2 Escolher Serviço	5
-1.3 Contrato Novo ou Existente?	6
-2.0 Criação do Contrato	8
-2.1 Confirmar Dados Para Contrato	16
-2.2 Anexar Arquivos – Contrato	16
-3.0 Criação do Projeto	19
+```
+LEGENDAS DE PENDÊNCIAS NO DOCUMENTO-2
+PONTOS DE ATENÇÃO-4
+DETALHAMENTO-5
+1.0 Criação do Projeto-5
+1.1 Login-5
+1.2 Escolher Serviço-5
+1.3 Contrato Novo ou Existente?-6
+2.0 Criação do Contrato-8
+2.1 Confirmar Dados Para Contrato-16
+2.2 Anexar Arquivos – Contrato-16
+3.0 Criação do Projeto-19
 3.1 Confirmar Envio do Projeto	22
-3.2 Anexar Arquivos - Projeto	22
-4.0 Análise de Documentos	24
-4.1 Assinatura de Contratos	28
-4.2 Revisão do Pedido	30
-5.0 Verificação de Contrato	30
-6.0 Análise Comercial	32
-7.0 Aguardando Negociação Com Cliente	35
-8.0 Análise do Projeto	36
-9.0 Envio Para Levantamento em Campo	41
-10.0 Solicitação de Orçamento	42
-10.1 Realização do Orçamento	44
-10.2 Orçamento, Aprovação do Orçamento	46
-10.3 Orçamento e Emissão de Fatura	51
-10.4 Escolha do Cliente, Obra Pela Distribuidora ou Por Terceiros	55
-10.5 Distribuidora irá executar a obra	60
-10.6 Execução de Obra pela Distribuidora	61
-10.6.1 Execução de Obra de Manutenção pela Distribuidora	63
-10.7 Cliente irá Executar a Obra	64
-10.8 Cliente irá Enviar os Documentos da Empresa Contratada	68
-10.8.1 Solicitar Dados do Comitê	71
-10.9 Comissionamento da Obra	74
-10.9.1 Incorporação de Ativos e Restituição	77
-11.0 Autorização Para Ocupação	83
-12.0 Cadastro Técnico	88
-13.0 Vistoria da Ocupação	89
-14.0 Vistoria Autorização Vencida	92
-15.0 Cancelar Autorização	93
-16.0 Ação Administrativa	96
-17.0 Gerar Nota de Corte	98
-17.1 Gerar Pedido Autorização de Corte	100
-17.2 Realizar Corte	103
-
+3.2 Anexar Arquivos - Projeto-22
+4.0 Análise de Documentos-24
+4.1 Assinatura de Contratos-28
+4.2 Revisão do Pedido-30
+5.0 Verificação de Contrato-30
+6.0 Análise Comercial-32
+7.0 Aguardando Negociação Com Cliente-35
+8.0 Análise do Projeto-36
+9.0 Envio Para Levantamento em Campo-41
+10.0 Solicitação de Orçamento-42
+10.1 Realização do Orçamento-44
+10.2 Orçamento, Aprovação do Orçamento-46
+10.3 Orçamento e Emissão de Fatura-51
+10.4 Escolha do Cliente, Obra Pela Distribuidora ou Por Terceiros-55
+10.5 Distribuidora irá executar a obra-60
+10.6 Execução de Obra pela Distribuidora-61
+10.6.1 Execução de Obra de Manutenção pela Distribuidora-63
+10.7 Cliente irá Executar a Obra-64
+10.8 Cliente irá Enviar os Documentos da Empresa Contratada-68
+10.8.1 Solicitar Dados do Comitê-71
+10.9 Comissionamento da Obra-74
+10.9.1 Incorporação de Ativos e Restituição-77
+11.0 Autorização Para Ocupação-83
+12.0 Cadastro Técnico-88
+13.0 Vistoria da Ocupação-89
+14.0 Vistoria Autorização Vencida-92
+15.0 Cancelar Autorização-93
+16.0 Ação Administrativa-96
+17.0 Gerar Nota de Corte-98
+17.1 Gerar Pedido Autorização de Corte-100
+17.2 Realizar Corte-103
+```
 
 
 ### PONTOS DE ATENÇÃO
