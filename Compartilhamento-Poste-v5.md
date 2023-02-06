@@ -274,4 +274,5 @@ ______________________________________________________________________________
 ## 🚀 Funcionalidades previstas
 - Endpoint
 - 
-#### ESPECIFICAÇÃO FUNCIONAL :  https://link.do.arquivo.com
+#### [Especificação Funcional](https://github.com/rfarisil/teste-1/wiki/ESPECIFICA%C3%87%C3%83O-FUNCIONAL)
+
