@@ -274,5 +274,5 @@ ______________________________________________________________________________
 ## 🚀 Funcionalidades previstas
 - Endpoint
 - 
-#### [Especificação Funcional]
+#### 
 
