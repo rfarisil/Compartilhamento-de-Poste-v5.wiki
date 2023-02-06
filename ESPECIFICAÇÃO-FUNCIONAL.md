@@ -152,12 +152,12 @@ Nº	Classificação da atividade	Prazo de validade	Tabela/Coluna no Banco
 
 
 #### DETALHAMENTO
-1.0 Criação do Projeto  
-1.1 Login 
+### 1.0 Criação do Projeto  
+### 1.1 Login 
 
 	Para esta atividade serão necessários três tipos de logins: Interno - Distribuidora, Responsável Técnico e Cliente (Operadora). Não se aplica o detalhamento neste documento. 
 Seguiremos para próxima etapa.
-1.2 Escolher Serviço
+### 1.2 Escolher Serviço
 
 Poderá executar esta etapa: Cliente (Operadora) ou Responsável Técnico.	
 Diferente do PP antigo, começaremos pela escolha do serviço/atividade no fluxo desta EF 07 – Compartilhamento de Postes, pois a identificação da empresa será feita automaticamente após fornecimento dos dados do endereço (município). 
@@ -165,7 +165,7 @@ Na tela principal, serão exibidos todos os serviços disponíveis. Os serviços
 Haverá um ícone que representará o serviço em questão: “Compartilhamento de Postes”. Esse serviço será classificado como OUTROS. Ao selecionar o serviço “Compartilhamento de Postes”, será apresentada uma nova tela com a descrição dos serviços disponíveis:
 Compartilhamento de Postes: Serviço para atendimento das solicitações de ocupação de postes (compartilhamento) da rede elétrica (aérea de distribuição) para telecomunicações e demais ocupantes. Esse serviço não se aplica à ocupação em postes ornamentais e torres metálicas e estruturas de linhas de transmissão.
 Ao final do texto, apresentar um botão “Iniciar”.
-1.3 Contrato Novo ou Existente?
+### 1.3 Contrato Novo ou Existente?
 
 Haverá um box para que o cliente/responsável técnico preencha com o CNPJ para que seja verificada a existência de contrato ou não. 
 
@@ -318,7 +318,7 @@ Em caso de Novo Contrato, permitir preenchimento manual.	SIM
 Poderá executar esta etapa: Cliente (Operadora) ou Representante Legal.
 Serão exibidos os dados previamente preenchidos pelo cliente ou representante, para confirmação dos dados. Dados fornecidos serão salvos para confecção do contrato.
 Seguiremos para a etapa 2.2 Anexar Arquivos - Contrato.
-2.2 Anexar Arquivos – Contrato
+## 2.2 Anexar Arquivos – Contrato
 Documentação Necessária Para Elaboração de Contrato em Caso de:
 a) Pessoa jurídica detentora da concessão, autorização, licença ou permissão para explorar serviços de telecomunicações (telefonia, comunicação, TV a cabo, transmissão de dados etc.):
 Nº	Documentos Comerciais	Nome / Data / Hora dos Anexos	Situação 
@@ -561,7 +561,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 Poderá executar esta etapa: Cliente (Operadora) ou Responsável Técnico.
 Serão exibidos os dados previamente preenchidos pelo projetista para confirmação dos dados. Projeto será salvo como projeto incompleto.   (Salvar o projeto se confirmados os dados. Caso seja necessário revisão dos dados, voltar para edição dos dados fornecidos, loop até aprovar dados e salvará como projeto incompleto).
 Seguiremos para próxima etapa.
-3.2 Anexar Arquivos - Projeto  
+## 3.2 Anexar Arquivos - Projeto  
 
 Poderá executar esta etapa: Cliente (Operadora) ou Responsável Técnico. 
 Neste fluxo, o anexo de documentos deverá ser realizado por tipo de documento (podendo ser anexado mais de um documento por tipo), sendo feitos os anexos separadamente, conforme tabela a seguir. Limitar tamanho dos anexos conforme regras atuais do site PP. Verificar questão de proibir anexar arquivo ZIP (segurança da informação).
@@ -609,7 +609,7 @@ Fonte	Calibri; 12px; RGB 0-0-0
 No resultado da análise da solicitação serão apresentadas eventuais ressalvas e, quando for o caso, os respectivos motivos de reprovação e as providências corretivas necessárias.
 Também é após os anexos que será obtido o protocolo SAP/ número de atividade. 
 Seguir para a etapa 6.0.
-4.0 Análise de Documentos
+## 4.0 Análise de Documentos
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Ao chegar nesta etapa criaremos a Análise Comercial (1) com loop e iremos alterar o STATUS do projeto conforme detalhado abaixo:
@@ -889,7 +889,7 @@ Campo texto do parecer deverá possuir até mil caracteres.
 [A DEFINIR]: Verificar com Thomas a possibilidade do requerimento abaixo.
 Na tela de gestão de projetos interno, o sistema deve permitir filtrar por CNPJ todos os projetos pendentes REPROVAÇÃO COMERCIAL, sendo que a equipe da comercial poderá reprovar todos os projetos pendentes de uma única vez.
 
-7.0 Aguardando Negociação Com Cliente
+## 7.0 Aguardando Negociação Com Cliente
 
 Poderá executar esta etapa: Responsável Técnico.
 Caso chegue nesta etapa, haverá três botões a serem escolhidos:
@@ -903,7 +903,7 @@ Reapresentar Projeto, Cancelar Projeto, Negociar Contrato.
 Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 1	Interno		Cancelado	Cancelado	Ao ser escolhida a opção Cancelar Projeto na etapa 7.0. 
 2	Externo		Cancelado	Cancelado	Ao ser escolhida a opção Cancelar Projeto na etapa 7.0.
-8.0 Análise do Projeto
+### 8.0 Análise do Projeto
 
 Poderá executar esta etapa: Interno – Distribuidora.
 	Nesta etapa, iremos criar uma Técnica O&M – Análise Projetos (4), conforme detalhado abaixo.
@@ -993,7 +993,7 @@ Nº	Nome / Descrição do Campo	Tabela / Coluna no Banco	Quantidade Informada No
 5	Pontos a regularizar		Mesmo que o 0.	
 6	Total Quantidade de Pontos Faturados		Mesmo que o 0.	
 
-9.0 Envio Para Levantamento em Campo
+### 9.0 Envio Para Levantamento em Campo
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Iremos abrir uma análise Técnica O&M -  Levantamento e Fiscalização sem loop (5) que será preenchida automaticamente através de resultado obtido pelo WebService de Despacho O&M (disparar o WebService junto com a criação da análise). O site irá atualizar o STATUS conforme detalhado abaixo:
@@ -1236,7 +1236,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 1	Interno		Orçamento Emitido e Aguardando Retorno do Cliente  	Concluído	Com a emissão do Orçamento e Documentos no resultado da análise (8).
 2	Externo		Orçamento Emitido e Aguardando Retorno do Cliente  	Concluído	Igual ao interno
 
-10.4 Escolha do Cliente, Obra Pela Distribuidora ou Por Terceiros
+### 10.4 Escolha do Cliente, Obra Pela Distribuidora ou Por Terceiros
 
 	
 Em caso de Primeiro Orçamento: 
@@ -1330,7 +1330,7 @@ Atenciosamente,
 [EMPRESA].   
 
 FONTE	Calibri; 12px; RGB 0-0-0;
-10.5 Distribuidora irá executar a obra  
+### 10.5 Distribuidora irá executar a obra  
 
 	Com o resultado da análise (11), a Distribuidora irá executar a obra, iremos encerrar a medida X070 como PROCEDENTE e a medida X008 como PROCEDENTE (a medida X009 continuará a ser encerrada pelo CCS). Mudaremos o STATUS do site e iremos informar o cliente e o projetista conforme detalhado abaixo: 
 
@@ -1376,7 +1376,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 1	Interno		Aguardando Execução de Obra Pela Distribuidora	Em Execução	Após fechamento das medidas X104 e X105.
 2	Externo		Documentos Aprovados - Aguardar Execução de Obra	Em Execução	Igual ao interno.
 Aguardaremos retorno do SAP na interface XI_RETORNO_R3 informando que a obra foi concluída (no ECC é a medida 0380, e no CCS é a X096/X097/X098/X099/X100/X101/X102/X103 dependendo do tempo da obra), seguiremos para a etapa 11.0 Autorização Para Ocupação.
-10.6.1 Execução de Obra de Manutenção pela Distribuidora
+### 10.6.1 Execução de Obra de Manutenção pela Distribuidora
 
 Após essa etapa aguardaremos a conclusão da obra conforme detalhado abaixo. Voltar ao STATUS Aguardando Execução de Obra DE Manutenção Pela Distribuidora.
 
@@ -1389,7 +1389,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 [NECESSITA DEV SAP]: Aguardaremos retorno do SAP na interface XI_RETORNO_R3 informando que a obra foi concluída (no ECC é a medida 0380), seguiremos para a etapa 11.0 Autorização Para Ocupação. 
 Pergunta: Haverá medidas no CCS para controlar a nota Z2? 
 Resposta: Entendo que sim, quando da necessidade de correção de estrutura de responsabilidade da distribuidora (Exemplo: Poste Podre). Prazo deve estar diretamente atrelado ao prazo da Z1
-10.7 Cliente irá Executar a Obra 
+### 10.7 Cliente irá Executar a Obra 
 
 	Com o resultado da análise (11), Cliente irá executar a obra, iremos encerrar a medida X070 como IMPROCEDENTE, a medida X008 como PROCEDENTE (a medida X009 continuará a ser encerrada pelo CCS) e abrir a medida X072. Mudaremos o STATUS do site conforme detalhado abaixo: 
 
@@ -1568,7 +1568,7 @@ Atenciosamente,
 FONTE	Calibri; 12px; RGB 0-0-0;
 Com a aprovação desta Análise (14) será disparado o STATUS “Aguardando Comissionamento” (verificar se existe no PP antigo). Alteramos direto o STATUS pois as etapas necessárias pós comitê descritas nesta etapa do diagrama são realizadas em outras aplicações, ex.: Solicitar desligamento de energia.
 Seguiremos para próxima etapa 10.9.
-10.9 Comissionamento da Obra 
+### 10.9 Comissionamento da Obra 
 
 	Habilitar o botão Solicitar Comissionamento (obra finalizada). O botão habilitará uma nova etapa de anexo de documentos para que seja informado os documentos relacionados ao comissionamento, será criada uma Análise de Comissionamento (15) com loop: 
 
@@ -2032,7 +2032,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 1	Interno		Projeto Cancelado	Cancelado	Ao ser escolhida a opção Cancelar Projeto na análise (27) 
 2	Externo		Projeto Cancelado	Cancelado	Ao ser escolhida a opção Cancelar Projeto na análise (27) 
-17.1 Gerar Pedido Autorização de Corte
+### 17.1 Gerar Pedido Autorização de Corte
 
 
 	Ao chegarmos nesta etapa, será aberta uma Pedido Autorização Para Corte (28) conforme detalhado abaixo:
