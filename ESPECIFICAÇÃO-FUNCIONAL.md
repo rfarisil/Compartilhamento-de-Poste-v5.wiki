@@ -1912,7 +1912,7 @@ Nº	Tipo de Análise	Medida(s)	Prazo	Objetivo	Opções de resultado
 •	Caso Projeto Vencido SEM Ocupação, seguiremos para a etapa 15.0 Cancelar Autorização e em paralelo, a etapa 12.0 Cadastro Técnico, para realizar a retirada do cadastro no GISD.
 •	Caso Projeto Vencido COM Ocupação, seguiremos para a etapa 16.0 Ação Administrativa.
 
-15.0 Cancelar Autorização
+### 15.0 Cancelar Autorização
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Caso chegue nesta etapa, será criada uma Análise Técnica (24), onde será feito o cancelamento do projeto conforme detalhado abaixo:
