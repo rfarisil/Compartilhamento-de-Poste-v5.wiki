@@ -1,4 +1,3 @@
-****
 # 🛡️ 1.0 Criação do Projeto 
 
 
@@ -240,6 +239,20 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ![image](https://user-images.githubusercontent.com/124386955/216677810-ca68159e-9cee-49fe-9bde-17ef30c59ca5.png)
 
+________________________________________________________________________________________________________________
+
+
+
+
+>
+>
+>
+>
+>
+>
+>
+>
+>
 
 
 
@@ -247,12 +260,8 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 
 
-
-
-
-
-
-#### [ESPECIFICAÇÃO FUNCIONAL](https://github.com/rfarisil/teste-1/wiki/ESPECIFICA%C3%87%C3%83O-FUNCIONAL)
+🔎
+#### **[ESPECIFICAÇÃO FUNCIONAL](https://github.com/rfarisil/teste-1/wiki/ESPECIFICA%C3%87%C3%83O-FUNCIONAL)**
 
 ______________________________________________________________________________
 
