@@ -458,7 +458,7 @@ Fonte	Calibri; 12px; RGB 0-0-0
 Também é após os anexos que será obtido o protocolo SAP/ número de atividade.   
 Seguiremos para a etapa 4.0 Análise de Documentos.
 
-3.0 Criação do Projeto
+### 3.0 Criação do Projeto
 
 Poderá executar esta etapa: Responsável Técnico.  
 Esta etapa ocorrerá somente caso seja um Contrato Existente (após selecionada a opção Apresentação de Projeto Para Ocupação de Poste) ou após aprovação da análise (2) para um Contrato Novo.
@@ -595,7 +595,7 @@ Fonte	Calibri; 12px; RGB 0-0-0
 
 
 
-Informativo	Conforme Resolução Conjunta ANEEL/ANATEL 001/1999 a Distribuidora tem o prazo total de até 90 (noventa) dias, contado da data de seu recebimento da solicitação, para informar ao Ocupante e ao profissional responsável o resultado da análise da atividade.
+### **Informativo Conforme Resolução Conjunta ANEEL/ANATEL 001/1999 a Distribuidora tem o prazo total de até 90 (noventa) dias, contado da data de seu recebimento da solicitação, para informar ao Ocupante e ao profissional responsável o resultado da análise da atividade.**
 
 No resultado da análise da solicitação serão apresentadas eventuais ressalvas e, quando for o caso, os respectivos motivos de reprovação e as providências corretivas necessárias.
 Também é após os anexos que será obtido o protocolo SAP/ número de atividade. 
@@ -711,7 +711,7 @@ Atenciosamente,
 Fonte	Calibri; 12px; RGB 0-0-0
 
 
-4.1 Assinatura de Contratos
+### 4.1 Assinatura de Contratos
 
 Poderá executar esta etapa: Cliente – Operadora ou Representante Legal.	
 	Nesta etapa o Cliente – Operadora ou Representante Legal deverá assinar o contrato e anexá-lo ao projeto através do botão ANEXAR CONTRATO ASSINADO, ou, pedir a revisão do contrato através do botão REVISAR CONTRATO.
@@ -733,7 +733,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 
 [A DEFINIR]: Não existe hoje no PP este Login de Cliente, como iremos salvar esses “pareceres”? Ver com Thomas. 
 
-4.2 Revisão do Pedido
+### 4.2 Revisão do Pedido
 
 Poderá executar esta etapa: Cliente (Operadora) ou Representante Legal.
 Caso chegue nesta etapa, haverá um botão Revisar Pedido será permitido alterar os dados de formulário(s) previamente preenchido(s) e passar pela etapa 2.2 ou 2.5 Anexar Arquivos novamentenovamente acrescentando novos arquivos sem remover os já existentes. 
@@ -1000,7 +1000,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 	Após resultado da Análise (5), voltaremos a etapa 8.0 Análise de Projeto.
 
 
-10.0 Solicitação de Orçamento
+### 10.0 Solicitação de Orçamento
 
 Poderá executar esta etapa: Responsável Técnico. 
 Caso chegue nesta etapa, o Responsável Técnico poderá selecionar um dos três botões conforme detalhados a seguir:
@@ -1027,7 +1027,7 @@ Nº	Tipo de Análise	Medida(s)	Prazo	Objetivo	Opções de resultado
 •	Caso Obra Manutenção: [NECESSITA DEV SAP]: uma interface deve criar uma medida [A DEFINIR]: X?? Nota do tipo Z2 para elaborar projeto e orçamento de manutenção na rede. O sistema deverá monitorar a conclusão desta nota, para seguir com a etapa 11.0 Autorização Para Ocupação. 
 •	Caso Obra Cliente e Manutenção: seguiremos para a etapa 10.1 Realização do Orçamento, onde será [NECESSITA DEV SAP]: criada uma medida X007 Nota do tipo Z1, e em paralelo, uma medida [A DEFINIR]: X??, interface deve criar uma Nota do tipo Z2 para elaborar projeto e orçamento de manutenção na rede. O sistema deverá monitorar a conclusão de ambas as notas, para seguir com a etapa 11.0 Autorização Para Ocupação. 
 
-10.1 Realização do Orçamento
+### 10.1 Realização do Orçamento
 	Iremos criar a Análise Técnica (7) sem loop que será automaticamente encerrada pelo ECC através do fechamento da medida X007.
 
 Nº	Tipo de Análise	Medida(s)	Prazo	Objetivo	Opções de resultado
@@ -1070,7 +1070,7 @@ Com Obra ou Sem Obra
 
 
 
-10.2 Orçamento, Aprovação do Orçamento
+### 10.2 Orçamento, Aprovação do Orçamento
 	
 * Caso o projetista responda SIM para a questão: “Autoriza a distribuidora a entregar junto com o orçamento de conexão, o documento para pagamento dos custos da obra para possibilitar o compartilhamento da infraestrutura?” no item 10.0, após com a conclusão do Orçamento de Conexão seguiremos para a próxima etapa 10.3 Orçamento e Emissão de Fatura.
 * Caso o projetista responda NÃO para a questão: “Autoriza a distribuidora a entregar junto com o orçamento de conexão, o documento para pagamento dos custos da obra para possibilitar o compartilhamento da infraestrutura ?” no item 10.0, após com a conclusão do Orçamento de Conexão mudaremos o STATUS do site e seguiremos fluxo detalhado abaixo: 
@@ -1170,7 +1170,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 
 
 
-10.3 Orçamento e Emissão de Fatura
+### 10.3 Orçamento e Emissão de Fatura
 
 	Após a conclusão do Orçamento ou caso o projetista tenha autorizado a entregar junto com o orçamento da obra e o documento para pagamento dos custos, mudaremos o STATUS do site para: 
 	
@@ -1308,9 +1308,9 @@ FONTE	Calibri; 12px; RGB 0-0-0;
 
 
 
-Especificações	Redação do e-mail da análise (11) Segundo Reorçamento / Cancelado
-Título do E-mail	Atividade [Número da Atividade] |  Orçamento vencido
-Corpo do E-mail	Prezado(a),
+### **Especificações	Redação do e-mail da análise (11) Segundo Reorçamento / Cancelado**
+**Título do E-mail	Atividade [Número da Atividade] |  Orçamento vencido**
+**Corpo do E-mail	Prezado(a),**
 
 Em atenção à solicitação registrada em nosso sistema por meio da ATIVIDADE número [NÚMERO DA ATIVIDADE], informamos que o orçamento perdeu a validade e foi cancelado.
 
@@ -1357,8 +1357,8 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
 
 Não permitir prosseguir para a etapa de Autorização Para Ocupação se estivermos nessa etapa de paralização. 
 [NECESSITA DEV SAP]: Fazer melhoria no CCS para que não seja possível disparar medidas de finalização de obra enquanto houver medida de paralização aberta.
-	Finalizaremos a análise (34) de forma automática com o fechamento das medidas X104 e X105.
-Parecer automatizado	Encerrada suspensão de obra na data [DATA DO FECHAMENTO DA MEDIDA]. Daremos continuidade a execução da obra.
+	**Finalizaremos a análise (34) de forma automática com o fechamento das medidas X104 e X105.**
+**Parecer automatizado	Encerrada suspensão de obra na data [DATA DO FECHAMENTO DA MEDIDA]. Daremos continuidade a execução da obra.**
 
 	Após essa etapa aguardaremos a conclusão da obra conforme detalhado abaixo. Voltar ao STATUS Aguardando Execução de Obra Pela Distribuidora.
 
@@ -1503,7 +1503,7 @@ FONTE	Calibri; 12px; RGB 0-0-0;
 
 	Seguiremos para próxima etapa. 
 
-10.8.1 Solicitar Dados do Comitê 
+### 10.8.1 Solicitar Dados do Comitê 
 
 	Iremos habilitar o botão Solicitar Análise do Comitê de Obras (informativo: para desligamento programado), que habilitará uma nova etapa de anexo de documentos para que seja informada a necessidade de desligamento de energia e então será criada uma Análise Técnica (14) com loop e mudar O STATUS do projeto conforme indicado abaixo:
 Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regras
@@ -1703,7 +1703,7 @@ Nº	Tipo de Análise	Medida(s)	Prazo	Objetivo	Opções de resultado
 17	Análise Cadastro GISD	[NECESSITA DEV SAP]: [A DEFINIR]: Abrir medida  X?? e fechar com a conclusão desta análise	30 dias corridos.	Atualizar cadastro de no GISD	Concluído;
 
 
-11.0 Autorização Para Ocupação
+### 11.0 Autorização Para Ocupação
 
 Poderá executar esta etapa: Interno – Distribuidora.
 A etapa de Autorização Para Ocupação é habilitada nas seguintes condições:
@@ -1798,7 +1798,7 @@ ATENÇÃO: Após o término do prazo de validade da  acima indicado, a AUTORIZA�
 Atenciosamente (Distribuidora do Grupo)
 FONTE	Calibri; 12px; RGB 0-0-0;
 
-12.0 Cadastro Técnico
+### 12.0 Cadastro Técnico
 
 Poderá executar esta etapa: Interno – Distribuidora.
 
@@ -1816,7 +1816,7 @@ Ao ser concluída a Análise 21, será alterado o STATUS no site:
 Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 1	Interno		Cadastro da ocupação no GISD concluído	Concluído	Após resultado da análise (21) 
 
-13.0 Vistoria da Ocupação
+### 13.0 Vistoria da Ocupação
 
 Poderá executar esta etapa: Responsável Técnico. 
 	Nesta etapa, o cliente/responsável técnico deverá preencher os dados, e anexar arquivos conforme indicados nas tabelas abaixo:
@@ -1858,7 +1858,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 2	Externo		Vistoria Reprovada – Aguardando solicitação de nova vistoria	Reprovado	Caso Vistoria Reprovada
 
 
-Após a segunda reprova, devemos realizar uma análise comercial, seguindo para a etapa 15.0 Ação Administrativa.
+**Após a segunda reprova, devemos realizar uma análise comercial, seguindo para a etapa 15.0 Ação Administrativa.**
 
 Especificações	Redação do e-mail da análise (22)
 Título do E-mail	Atividade [Número da Atividade] | Resultado da Vistoria do Projeto de Compartilhamento de Infraestrutura 
@@ -1884,7 +1884,7 @@ Atenciosamente,
 
 
 
-14.0 Vistoria Autorização Vencida
+### 14.0 Vistoria Autorização Vencida
 
 Poderá executar esta etapa: Interno – Distribuidora.
 
@@ -1948,7 +1948,7 @@ FONTE	Calibri; 12px; RGB 0-0-0;
 	Neste momento, encerramos o projeto no site.
 
 
-16.0 Ação Administrativa
+### 16.0 Ação Administrativa
 
 Poderá executar esta etapa: Interno – Distribuidora.
 Ao chegar nesta etapa, será aberta uma Análise Comercial (26) conforme detalhado abaixo:
@@ -2004,7 +2004,7 @@ Atenciosamente,
 [EMPRESA].
 FONTE	Calibri; 12px; RGB 0-0-0;
 
-17.0 Gerar Nota de Corte
+### 17.0 Gerar Nota de Corte
 
 Nesta etapa, será criada uma Análise Técnica O&M - Análise Projetos (27) detalhada abaixo:
 
@@ -2064,7 +2064,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 2	Externo		Corte em execução	Em execução	Com o resultado da análise (29) 
 
 
-17.2 Realizar Corte
+### 17.2 Realizar Corte
 
 	Ao chegarmos nesta etapa, será aberta uma Análise Operação Campo (30) conforme detalhado abaixo:
 
@@ -2160,7 +2160,7 @@ Nº	Interno/Externo	Id do Status	Descrição do Status	TAG	Regra
 
 
 
-WEBSERVICE DESPACHO O&M
+**WEBSERVICE DESPACHO O&M**
 
 
 E-mails do dia 26/05/2022. 
