@@ -32,10 +32,16 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ## 2.0 Criação do Contrato
 
-**Front irá coletar as informações referentes ao projeto** 
+```
+2.1 => Front irá coletar as informações referentes a criação de contrato para a montagem do json. Está etapa de criação de contrato será persistido no mesmo momento em que será criado o projeto (ponto 3.1 da EF), unindo assim as informações.
+2.1 => Será apresentado na tela os dados fornecidos na tela para a verificação do usuário
+2.2 => Será coletado as informações dos anexos para a criação de contrato, está informação será persistida no mesmo momento em que iremos adicionar os anexos do projeto (ponto 3.2 da EF).
+2.3 => Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json (ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.
+2.4 => repetirá a etapa 2.12.5 => Repetirá a etapa 2.2
+```
 
 
-## 2.1 Confirmar Dados Para Contrato
+## 3.0 Confirmar Dados Para Contrato
 
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
