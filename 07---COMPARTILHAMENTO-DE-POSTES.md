@@ -3,28 +3,20 @@
 
 
 
-
-
-
-# 🛡️ 1.0 Criação do Projeto 
-🔌 ⚡ 
-
-
 ## 1.2 Escolher Serviço 
-```
-O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":7
-```
+
+*O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":7*
+
 ## 1.3 Deseja Realizar Orçamento Estimado
-**Deve-se validar se o munícipio está coberto pelos serviços da CPFL**
+*Deve-se validar se o munícipio está coberto pelos serviços da CPFL*
 
 
 ![image](https://user-images.githubusercontent.com/124386955/216668110-b16b0999-905a-4ed7-ab4e-b67822181f7f.png)
 
 
 
-```
-/api/webservices/validar/empresa?codigoMunicipio=3528403&cnpjCliente=21666653000184
-```
+*/api/webservices/validar/empresa?codigoMunicipio=3528403&cnpjCliente=21666653000184*
+
 
 
  
@@ -32,22 +24,66 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ## 2.0 Criação do Contrato
 
+*Front irá coletar as informações referentes a criação de contrato para a montagem do json. Está etapa de criação de contrato será persistido no mesmo momento em que será criado o projeto (ponto 3.1 da EF), unindo assim as informações.*
 
-2.1 => **Front irá coletar as informações referentes a criação de contrato para a montagem do json. Está etapa de criação de contrato será persistido no mesmo momento em que será criado o projeto (ponto 3.1 da EF), unindo assim as informações.**
+## 2.1 Confirmar Dados Para Contrato 
 
-2.1 => **Será apresentado na tela os dados fornecidos na tela para a verificação do usuário.**
+*Será apresentado na tela os dados fornecidos na tela para a verificação do usuário.*
 
-2.2 => **Será coletado as informações dos anexos para a criação de contrato, está informação será persistida no mesmo momento em que iremos adicionar os anexos do projeto (ponto 3.2 da EF).**
+## 2.2 Anexar Arquivos – Contrato 
+*Será coletado as informações dos anexos para a criação de contrato, está informação será persistida no mesmo momento em que iremos adicionar os anexos do projeto (ponto 3.2 da EF).**
 
-2.3 => **Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json:**
+## 2.3 Criação da negociação dedo Distrato do  Contrato 
 
-**(ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.**
+*Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json:*
 
-2.4 => **repetirá a etapa 2.12.5 => Repetirá a etapa 2.2**
+*(ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.*
+
+
+## 2.4 Confirmar Envio do Dados da Negociação Distrato
+
+*repetirá a etapa 2.1 
+
+## 2.5 Anexar Arquivos – Negociação Distrato
+*Repetirá a etapa 2.2*
 
 
 
-## 3.0 Confirmar Dados Para Contrato
+## 3.0 Criação do Projeto
+
+*Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato*
+
+
+## 3.1 Confirmar Envio do Projeto 
+
+*Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")*
+
+![image](https://user-images.githubusercontent.com/124386955/217911852-1463af2d-66b7-4c91-a81d-9fe019fc8d7e.png)
+
+*ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")*
+
+![image](https://user-images.githubusercontent.com/124386955/217911953-f5b9d4c3-2e53-477c-8d66-449141736aa9.png)
+
+
+## 3.2 Anexar Arquivos - Projeto 
+
+*Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto*
+
+*Anexos de contrato:*
+
+![image](https://user-images.githubusercontent.com/124386955/217912272-984dc708-894e-48c7-9e0f-6b6ce01df319.png)
+
+![image](https://user-images.githubusercontent.com/124386955/217912309-821c0a09-ebcb-4849-b484-497d64352978.png)
+
+![image](https://user-images.githubusercontent.com/124386955/217912335-1df0c4a7-dbef-496e-8e2c-5daabd9fe5af.png)
+
+
+
+________________________________________________________________________________________________________________
+*Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato*
+
+
+
 
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
@@ -249,6 +285,11 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 </p>
 </details>
 
+
+__________________________________________________________________________________________________________________
+
+# verificar o que tem a baixo
+__________________________________________________________________________________________________________________
 
 3.1 => **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
 
