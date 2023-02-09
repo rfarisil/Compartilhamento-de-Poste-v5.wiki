@@ -42,7 +42,7 @@
 
 ## 2.4 Confirmar Envio do Dados da Negociação Distrato
 
-*repetirá a etapa 2.1 
+*Repetirá a etapa 2.1 
 
 ## 2.5 Anexar Arquivos – Negociação Distrato
 *Repetirá a etapa 2.2*
@@ -60,7 +60,7 @@
 
 ![image](https://user-images.githubusercontent.com/124386955/217911852-1463af2d-66b7-4c91-a81d-9fe019fc8d7e.png)
 
-*ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")*
+*Ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")*
 
 ![image](https://user-images.githubusercontent.com/124386955/217911953-f5b9d4c3-2e53-477c-8d66-449141736aa9.png)
 
