@@ -39,7 +39,9 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 2.2 => Será coletado as informações dos anexos para a criação de contrato, está informação será persistida no mesmo momento em que iremos adicionar os anexos do projeto (ponto 3.2 da EF).
 
-2.3 => Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json (ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.
+2.3 => Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json:
+
+(ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.
 
 2.4 => repetirá a etapa 2.12.5 => Repetirá a etapa 2.2
 
