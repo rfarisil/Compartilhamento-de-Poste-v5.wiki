@@ -250,9 +250,9 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 </details>
 
 
-3.1 **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
+3.1 => **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
 
-3.2 **Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
+3.2 => **Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
 
 ![image](https://user-images.githubusercontent.com/124386955/217808920-555e44ab-25f5-4648-9c7b-d41bf226890d.png)
 
@@ -260,7 +260,7 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ![image](https://user-images.githubusercontent.com/124386955/217808977-aca3fdaa-45d7-4895-a9b1-fc40be233d2c.png)
 
-3.3 **Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto**
+3.3 => **Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto**
 
 
 
