@@ -286,37 +286,6 @@ ________________________________________________________________________________
 </details>
 
 
-__________________________________________________________________________________________________________________
-
-# verificar o que tem a baixo
-__________________________________________________________________________________________________________________
-
-3.1 => **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
-
-3.2 => **Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
-
-![image](https://user-images.githubusercontent.com/124386955/217808920-555e44ab-25f5-4648-9c7b-d41bf226890d.png)
-
-**Ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
-
-![image](https://user-images.githubusercontent.com/124386955/217808977-aca3fdaa-45d7-4895-a9b1-fc40be233d2c.png)
-
-3.3 => **Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto**
-
-
-
-![image](https://user-images.githubusercontent.com/124386955/217809137-49c9bf05-a1c3-4681-9445-2341b8e23785.png)
-![image](https://user-images.githubusercontent.com/124386955/217809162-6414359d-7e5d-45db-abab-edf9e0eee851.png)
-![image](https://user-images.githubusercontent.com/124386955/217809187-1946a3a7-a495-4e14-8489-dcbb2c9d3b2a.png)
-
-### **Anexos de contrato:**
-
--
--
--
--
-
-
 
 🔎
 #### [ESPECIFICAÇÃO FUNCIONAL](https://everisgroup.sharepoint.com/sites/CPFL-ProjetoModernizaoPP/Documentos%20compartidos/Forms/AllItems.aspx?ct=1674129895118&or=Teams%2DHL&ga=1&noAuthRedirect=1&OR=Teams%2DHL&CT=1675966514137&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiIyNy8yMzAxMDEwMDkxMyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&id=%2Fsites%2FCPFL%2DProjetoModernizaoPP%2FDocumentos%20compartidos%2FGeneral%2F3%20%2D%20Execu%C3%A7%C3%A3o%2F1%20%2D%20Funcional%2F07%20%2D%20Compartilhamento%20de%20Postes&viewid=2f393e46%2Dbc93%2D424d%2D81ed%2Da26e5ea5fd2c)
