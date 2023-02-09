@@ -256,7 +256,7 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ![image](https://user-images.githubusercontent.com/124386955/217808920-555e44ab-25f5-4648-9c7b-d41bf226890d.png)
 
-**ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
+**Ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
 
 ![image](https://user-images.githubusercontent.com/124386955/217808977-aca3fdaa-45d7-4895-a9b1-fc40be233d2c.png)
 
