@@ -43,28 +43,6 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 
 ## 3.0 Confirmar Dados Para Contrato
 
-3.1 **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
-
-3.2 **Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
-
-![image](https://user-images.githubusercontent.com/124386955/217808920-555e44ab-25f5-4648-9c7b-d41bf226890d.png)
-
-**ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
-
-![image](https://user-images.githubusercontent.com/124386955/217808977-aca3fdaa-45d7-4895-a9b1-fc40be233d2c.png)
-
-3.3 **Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto**
-
-**Anexos de contrato:**
-
-![image](https://user-images.githubusercontent.com/124386955/217809137-49c9bf05-a1c3-4681-9445-2341b8e23785.png)
-![image](https://user-images.githubusercontent.com/124386955/217809162-6414359d-7e5d-45db-abab-edf9e0eee851.png)
-![image](https://user-images.githubusercontent.com/124386955/217809187-1946a3a7-a495-4e14-8489-dcbb2c9d3b2a.png)
-
-
-
-
-
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
 <p>
@@ -265,34 +243,31 @@ O frontend irá selecionar o serviço que deseja realizar, neste caso será alim
 </p>
 </details>
 
-**Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
 
-![image](https://user-images.githubusercontent.com/124386955/216677526-e2df629a-3d13-411a-8f43-81e39447c5b8.png)
+3.1 **Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato**
 
+3.2 **Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")**
+
+![image](https://user-images.githubusercontent.com/124386955/217808920-555e44ab-25f5-4648-9c7b-d41bf226890d.png)
 
 **ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")**
 
+![image](https://user-images.githubusercontent.com/124386955/217808977-aca3fdaa-45d7-4895-a9b1-fc40be233d2c.png)
 
-![image](https://user-images.githubusercontent.com/124386955/216677810-ca68159e-9cee-49fe-9bde-17ef30c59ca5.png)
-
-________________________________________________________________________________________________________________
-
+3.3 **Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto**
 
 
 
->
->
->
->
->
->
->
->
->
+![image](https://user-images.githubusercontent.com/124386955/217809137-49c9bf05-a1c3-4681-9445-2341b8e23785.png)
+![image](https://user-images.githubusercontent.com/124386955/217809162-6414359d-7e5d-45db-abab-edf9e0eee851.png)
+![image](https://user-images.githubusercontent.com/124386955/217809187-1946a3a7-a495-4e14-8489-dcbb2c9d3b2a.png)
 
+### **Anexos de contrato:**
 
-
-
+-
+-
+-
+-
 
 
 
