@@ -42,7 +42,7 @@
 
 ## 2.4 Confirmar Envio do Dados da Negociação Distrato
 
-*Repetirá a etapa 2.1 
+*Repetirá a etapa 2.1* 
 
 ## 2.5 Anexar Arquivos – Negociação Distrato
 *Repetirá a etapa 2.2*
