@@ -78,6 +78,45 @@
 ![image](https://user-images.githubusercontent.com/124386955/217912335-1df0c4a7-dbef-496e-8e2c-5daabd9fe5af.png)
 
 
+![image](https://user-images.githubusercontent.com/124386955/218079357-d3e60763-7ba2-428d-ad64-226ed970d4de.png)
+
+### Anexos de projeto:
+
+![image](https://user-images.githubusercontent.com/124386955/218079581-06448a81-1bc4-4125-b2df-10d9ca2f1d7d.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218079639-366e206b-f363-488e-b3bd-42ae50f9f9fd.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218079708-835e63a4-c26b-4a8c-b6e5-dbc059e40d75.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218079780-fe5da221-2866-4937-9d8d-2aad03e6448a.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218079881-d6526f88-e497-4261-9dac-81e1a83cccfb.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218079944-8cf2f870-ec2c-42a0-a202-0582cffbaf7d.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218080017-5dc16de9-ee4d-48c1-8564-664896d029c9.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218080090-6a9e0ea0-2fd3-4522-b914-0acefba27f20.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218080113-c8c0924e-c5c5-4ce5-905e-b42692799196.png)
+
+![image](https://user-images.githubusercontent.com/124386955/218080135-348ab751-7e43-4fe4-948c-e6d922f1847d.png)
+
+*Após anexar os aquivos iremos chamar o endpoint (/api/finalizarprojeto) para finalizar o projeto*
+
+![image](https://user-images.githubusercontent.com/124386955/218080248-65e98101-5fc9-4a84-9755-b85f4db8a126.png)
+
+*Após finalizar o projeto, foi conferido na tabela inbox_grupo qual foi o “nm_historico_grupo” gerado para que possamos mover para o inbox no endpoint* 
+
+
+
+
+
+
+
+
+
+
 
 ________________________________________________________________________________________________________________
 *Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato*
