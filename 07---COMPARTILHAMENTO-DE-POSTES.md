@@ -69,7 +69,7 @@
 
 *Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto*
 
-*Anexos de contrato:*
+### Anexos de contrato:
 
 ![image](https://user-images.githubusercontent.com/124386955/217912272-984dc708-894e-48c7-9e0f-6b6ce01df319.png)
 
