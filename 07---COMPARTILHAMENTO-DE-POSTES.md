@@ -111,19 +111,6 @@
 
 
 
-
-
-
-
-
-
-
-________________________________________________________________________________________________________________
-*Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato*
-
-
-
-
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
 <p>
