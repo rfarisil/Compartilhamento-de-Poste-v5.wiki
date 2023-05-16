@@ -8,105 +8,93 @@
 *O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":7*
 
 ## 1.3 Deseja Realizar Orçamento Estimado
-*Deve-se validar se o munícipio está coberto pelos serviços da CPFL*
+*Será verificado a existência de contrato no endpoint (/api/webservices/validar/empresa?codigoMunicipio={codigoMunicipio}&cnpjCliente={cnpjCliente})*
+
+**PRINT**
 
 
-![image](https://user-images.githubusercontent.com/124386955/216668110-b16b0999-905a-4ed7-ab4e-b67822181f7f.png)
-
-
-
-*/api/webservices/validar/empresa?codigoMunicipio=3528403&cnpjCliente=21666653000184*
-
-
-
- 
 
 
 ## 2.0 Criação do Contrato
 
-*Front irá coletar as informações referentes a criação de contrato para a montagem do json. Está etapa de criação de contrato será persistido no mesmo momento em que será criado o projeto (ponto 3.1 da EF), unindo assim as informações.*
+*Nesta estamos iremos realizar a criação do contrato, iniciando pelo endpoint (/api/parceironegocio/consultar/{documento}/{tipodocumento}*
+
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/759f5322-f551-47df-acf7-5703f064e0c9)
+
+*Posteriormente, iremos buscar o endereço informando o CEP no endpoint (api/internal/getendereco/{cep})*
+
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/dccbc925-a729-4fb3-aa4d-eb7a9d6a9633)
+
+
+
 
 ## 2.1 Confirmar Dados Para Contrato 
 
-*Será apresentado na tela os dados fornecidos na tela para a verificação do usuário.*
+*Nesta etapa, o front irá exibir os dados previamente preenchidos pelo cliente ou representante, para confirmação dos dados.*
 
 ## 2.2 Anexar Arquivos – Contrato 
-*Será coletado as informações dos anexos para a criação de contrato, está informação será persistida no mesmo momento em que iremos adicionar os anexos do projeto (ponto 3.2 da EF).**
-
-## 2.3 Criação da negociação dedo Distrato do  Contrato 
-
-*Caso o tipo de negociação de contrato seja do tipo “Distrato” devemos adicionar as seguintes informações no json:*
-
-*(ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.RamoAtividadeCliente, ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.PontosDesocupados e ProjetoCompartilhamentoPoste.InformacoesAdicionaisParaDistrato.NrAtividadeOuNotaServicoDesocupacao), além de alimentar com o valor 3 o campo ProjetoCompartilhamentoPoste.TipoNegociacaoNo nosso exemplo não se aplica.*
+*Nesta etapa iremos anexar arquivos contrato*
 
 
-## 2.4 Confirmar Envio do Dados da Negociação Distrato
-
-*Repetirá a etapa 2.1* 
-
-## 2.5 Anexar Arquivos – Negociação Distrato
-*Repetirá a etapa 2.2*
-
-
-
-## 3.0 Criação do Projeto
-
-*Front irá coletar as informações referentes a criação de projeto para a montagem do json. Está etapa de criação de contrato será unido com o json de criação de contrato*
 
 
 ## 3.1 Confirmar Envio do Projeto 
 
-*Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")*
+*Nesse momento será apresentado a tela para envio do Projeto que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
 
-![image](https://user-images.githubusercontent.com/124386955/217911852-1463af2d-66b7-4c91-a81d-9fe019fc8d7e.png)
 
-*Ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")*
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/eac5c9d5-afcb-401f-b095-b5856d014b0c)
 
-![image](https://user-images.githubusercontent.com/124386955/217911953-f5b9d4c3-2e53-477c-8d66-449141736aa9.png)
+*Posteoriormente iremos criar o projeto no endpoint (/api/criarprojeto)*
+
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/a4d74633-6a88-4184-81b6-4c3bfcccd9f7)
 
 
 ## 3.2 Anexar Arquivos - Projeto 
 
-*Ao retornar status 200 na etapa anterior será realizado um post no endpoint ("/api/arquivos/salvararquivo"), será adicionado os anexos do ponto 2.2 (criação de contrato) e da parte de criação de projeto*
+*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
 
-### Anexos de contrato:
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/f9390c57-ed5c-4ca8-806c-f8953d27a0db)
 
-![image](https://user-images.githubusercontent.com/124386955/217912272-984dc708-894e-48c7-9e0f-6b6ce01df319.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/ace3f30c-f85e-4954-af8a-fe715ffd570f)
 
-![image](https://user-images.githubusercontent.com/124386955/217912309-821c0a09-ebcb-4849-b484-497d64352978.png)
-
-![image](https://user-images.githubusercontent.com/124386955/217912335-1df0c4a7-dbef-496e-8e2c-5daabd9fe5af.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/fb03e554-da56-4187-958b-4c4f69f7cb63)
 
 
-![image](https://user-images.githubusercontent.com/124386955/218079357-d3e60763-7ba2-428d-ad64-226ed970d4de.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/d457e9e5-96bf-425f-bae4-32078b8c4168)
 
-### Anexos de projeto:
 
-![image](https://user-images.githubusercontent.com/124386955/218079581-06448a81-1bc4-4125-b2df-10d9ca2f1d7d.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/90dadd8b-8cec-40af-9ef7-cb62a4d43e24)
 
-![image](https://user-images.githubusercontent.com/124386955/218079639-366e206b-f363-488e-b3bd-42ae50f9f9fd.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/be4c1fe8-baa5-4d66-9db4-f4507ab6dc92)
 
-![image](https://user-images.githubusercontent.com/124386955/218079708-835e63a4-c26b-4a8c-b6e5-dbc059e40d75.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/bca24517-a7cc-4cec-8774-79506b26063c)
 
-![image](https://user-images.githubusercontent.com/124386955/218079780-fe5da221-2866-4937-9d8d-2aad03e6448a.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/e98ddc65-ec1b-43c2-8be4-662d92df5a02)
 
-![image](https://user-images.githubusercontent.com/124386955/218079881-d6526f88-e497-4261-9dac-81e1a83cccfb.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/880d4139-d5cf-4f60-b766-5db20c1d2457)
 
-![image](https://user-images.githubusercontent.com/124386955/218079944-8cf2f870-ec2c-42a0-a202-0582cffbaf7d.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/54a026db-8da3-4d43-a13f-c99115099e1a)
 
-![image](https://user-images.githubusercontent.com/124386955/218080017-5dc16de9-ee4d-48c1-8564-664896d029c9.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/808568d6-5bbb-4c0a-bddd-5f4f91cf608b)
 
-![image](https://user-images.githubusercontent.com/124386955/218080090-6a9e0ea0-2fd3-4522-b914-0acefba27f20.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/43be1fa0-6dfb-4b0e-8150-ff52958f1c79)
 
-![image](https://user-images.githubusercontent.com/124386955/218080113-c8c0924e-c5c5-4ce5-905e-b42692799196.png)
 
-![image](https://user-images.githubusercontent.com/124386955/218080135-348ab751-7e43-4fe4-948c-e6d922f1847d.png)
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/9028d622-ffd2-4283-aa4d-40673f7fc423)
 
-*Após anexar os aquivos iremos chamar o endpoint (/api/finalizarprojeto) para finalizar o projeto*
+![image](https://github.com/rfarisil/Compartilhamento-de-Poste-v5/assets/124386955/3412edef-b394-482e-9231-54a59c46ff72)
 
-![image](https://user-images.githubusercontent.com/124386955/218080248-65e98101-5fc9-4a84-9755-b85f4db8a126.png)
 
-*Após finalizar o projeto, foi conferido na tabela inbox_grupo qual foi o “nm_historico_grupo” gerado para que possamos mover para o inbox no endpoint* 
+
+
+
+
+
+
+
+
+
 
 
 
